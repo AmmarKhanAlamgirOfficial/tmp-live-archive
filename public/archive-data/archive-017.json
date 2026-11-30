@@ -1,5 +1,42 @@
 [
   {
+    "id": "6950",
+    "timestamp": "2026-11-14T03:37:06+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 7,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "ट्रंप ने चीनी जासूसी कांड के बाद हटाए जाने से पहले एनवीडिया के सीईओ जेनसेन ह्वांग से अपनी नौकरी बचाने के लिए लड़ने को कहा था।",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/14/trump-urged-nvidia-ceo-jensen-huang-to-5333.webp\" alt=\"Featured Image\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>खबरों के मुताबिक, ट्रंप ने राष्ट्रीय सुरक्षा से जुड़ी चिंताओं को खारिज कर दिया और ह्वांग का समर्थन किया, क्योंकि उन्हें डर था कि ह्वांग को हटाने से शेयर बाजार और अमेरिकी एआई दबदबे को नुकसान पहुंच सकता है।</p><p>ह्वांग ने ट्रंप पर काफी प्रभाव बना लिया था और राष्ट्रीय सुरक्षा के कट्टर समर्थकों के विरोध के बावजूद उन्हें चीन को कुछ एनवीडिया चिप्स बेचने की अनुमति देने के लिए मना लिया था।</p><p>स्रोत: एनवाईटी</p>"
+      },
+      "ur": {
+        "headline": "ٹرمپ نے چینی جاسوسی اسکینڈل کی وجہ سے برطرفی سے پہلے انویڈیا کے سی ای او جنسن ہانگ پر زور دیا تھا کہ وہ اپنی نوکری بچانے کے لیے لڑیں۔",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/14/trump-urged-nvidia-ceo-jensen-huang-to-5333.webp\" alt=\"Featured Image\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<p>اطلاعات کے مطابق ٹرمپ نے قومی سلامتی کے خدشات کو مسترد کرتے ہوئے ہانگ کی حمایت کی تھی، کیونکہ انہیں ڈر تھا کہ ہانگ کو ہٹانے سے اسٹاک مارکیٹ اور امریکہ کی اے آئی بالادستی کو نقصان پہنچ سکتا ہے۔</p><p>ہانگ نے ٹرمپ پر کافی اثر و رسوخ حاصل کر لیا تھا اور قومی سلامتی کے سخت گیر حامیوں کی مخالفت کے باوجود انہیں چین کو بعض انویڈیا چپ فروخت کرنے کی اجازت دینے پر آمادہ کر لیا تھا۔</p><p>ماخذ: این وائی ٹی</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-14-6950-trump-urged-nvidia-ceo-jensen-huang-to-f",
+    "timestamp": "2026-11-14T03:37:06+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 155,
+    "headline": "Trump urged Nvidia CEO Jensen Huang to fight for his job before his removal over a Chinese spy scandal.",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/14/trump-urged-nvidia-ceo-jensen-huang-to-5333.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Trump reportedly dismissed national security concerns and backed Huang, fearing his removal could hurt the stock market and U.S. AI dominance.</p><p>Huang had gained significant influence over Trump, persuading him to allow certain Nvidia chip sales to China despite opposition from national security hawks.</p><p>Source: NYT</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "6947",
     "timestamp": "2026-11-14T03:36:20+00:00",
     "author_name": "TMP Live Team",
