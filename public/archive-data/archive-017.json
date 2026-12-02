@@ -1,5 +1,597 @@
 [
   {
+    "id": "7007",
+    "timestamp": "2026-11-17T13:22:20+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>ASFAT तुर्की वायु सेना को 3,400 HGK-84 प्रेसिजन गाइडेंस किट मुहैया करा रहा है। उप रक्षा मंत्री और ASFAT के चेयरमैन मूसा हेइबेट ने 3 नवंबर 2026 को बताया कि तीसरी एविएशन रिपेयर फैक्ट्री में नई प्रोडक्शन लाइन के जरिए 2,250 किट सौंपे जा चुके हैं। इस प्रोजेक्ट के 2027 तक पूरा होने की उम्मीद है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>اسفات ترک فضائیہ کو 3,400 ایچ جی کے-84 پریزیسن گائیڈنس کٹس فراہم کر رہا ہے۔ نائب وزیر دفاع اور اسفات کے چیئرمین موسیٰ ہەیبت نے 3 نومبر 2026ء کو بتایا کہ تیسری ایوی ایشن ریپیئر فیکٹری میں نئی پروشن لائن کے ذریعے 2,250 کٹس فراہم کی جا چکی ہیں۔ اس منصوبے کی تکمیل 2027ء میں طے ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-17-7007-update",
+    "timestamp": "2026-11-17T13:22:20+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 199,
+    "headline": "",
+    "content": "<p>ASFAT is supplying the Turkish Air Force with 3,400 HGK-84 precision guidance kits. Deputy Defense Minister and ASFAT Chairman Musa Heybet stated on November 3, 2026, that 2,250 kits have been delivered via a new production line at the third aviation repair factory. The project is scheduled for completion in 2027.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7004",
+    "timestamp": "2026-11-17T07:08:27+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>अमेरिकी प्रतिनिधि जोकिन कास्त्रो (डेमोक्रेट-टेक्सास) ने वेस्ट बैंक में बस्तियों के विस्तार और बसाने वालों की हिंसा का मुकाबला करने के लिए तत्काल विधाई कदम उठाने की जोरदार मांग की है। उन्होंने 'स्टॉप द सेटलमेंट्स एक्ट' का समर्थन किया है, जिसके प्रतिनिधि सभा में 71 सह-प्रायोजक (को-स्पॉन्सर) हैं। यह कानून अवैध रूप से जमीन पर कब्जा करने वाले व्यक्तियों, कंपनियों और सरकारी मददगारों को निशाना बनाता है। कास्त्रो का कहना है कि जुबानी जमा-खर्च से काम नहीं चलेगा। उन्होंने कांग्रेस से अपील की है कि वह फिलिस्तीनी भूमि अधिकारों की रक्षा के लिए संघीय प्रतिबंध शक्तियों का इस्तेमाल करे और बस्तियों में बनने वाले सामानों के आयात पर प्रतिबंध लगाए।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>امریکی نمائندے جوکین کاست (ڈیموکریٹ۔ ٹیکساس) نے مغربی کنارے میں بستیوں کی توسیع اور قابضین کے تشدد کا مقابلہ کرنے کے لیے فوری طور پر قانون سازی کرنے پر زور دیا ہے۔ انہوں نے 'اسٹاپ دی سیٹلمنٹس ایکٹ' کی حمایت کی ہے، جس کے ایوانِ نمائندگان میں 71 ہم-تائید کنندگان (کو-اسپانسرز) موجود ہیں اور یہ قانون غیر قانونی طور پر زمینوں پر قبضہ کرنے والے افراد، کمپنیوں اور حکومتی مددگاروں کو نشانہ بناتا ہے۔ کاستر و کا کہنا ہے کہ صرف بیانات دینا کافی نہیں ہے، اس لیے انہوں نے کانگریس سے اپیل کی ہے کہ وہ فلسطینیوں کے زمینی حقوق کی حفاظت کے لیے وفاقی پابندی کے اختیارات کا استعمال کرے اور بستیوں میں تیار ہونے والی اشیا کی درآمد پر پابندی عائد کرے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-17-7004-update",
+    "timestamp": "2026-11-17T07:08:27+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 198,
+    "headline": "",
+    "content": "<p>U.S. Rep. Joquin Castro (D-TX) urged immediate legislative action to counter West Bank settlement expansion and settler violence. He promoted the Stop the Settlements Act, which has 71 House co-sponsors and targets individuals, companies, and government enablers of illegal land seizures. Castro argued that rhetoric is insufficient, urging Congress to use federal sanction powers and ban imports of settlement-produced goods to protect Palestinian land rights.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7001",
+    "timestamp": "2026-11-17T07:08:05+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/israeli-occupation-forces-brutally-assaulted-photo-5355.webp\" alt=\"featured image\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>इजरायली कब्जे वाली सेना ने फोटो पत्रकार सुलेमान अबू सरूर को वेस्ट बैंक के कब्जे वाले जेरिको में छह घंटे से ज्यादा समय तक हिरासत में रखने के बाद बेरहमी से पीटा, जिससे उनके शरीर पर चोट के निशान आ गए।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/israeli-occupation-forces-brutally-assaulted-photo-5355.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p>قابض اسرائیلی فوج نے مقبوضہ مغربی کنارے کے شہر اریحا میں فوٹو صحافی سلیمان ابو سرور کو چھ گھنٹے سے زائد حراست میں رکھنے کے بعد ان پر وحشیانہ تشدد کیا، جس کے نتیجے میں وہ زخمی ہو گئے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-17-7001-update",
+    "timestamp": "2026-11-17T07:08:05+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 192,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/israeli-occupation-forces-brutally-assaulted-photo-5355.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Israeli occupation forces brutally assaulted photojournalist Suleiman Abu Srour, causing him bruises, after detaining him for more than six hours in Jericho, in the occupied West Bank.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6998",
+    "timestamp": "2026-11-17T05:20:18+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>वेस्ट बैंक के सूत्रों ने खबर दी है कि कब्जे वाले वेस्ट बैंक के जेरिको प्रांत में एक इजरायली हमलावर ने 60 वर्षीय फलस्तीनी महिला फिद्दा मोहम्मद फुहैदात को गोली मारकर हत्या कर दी।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>مقبوضہ مغربی کنارے کے ذرائع کا کہنا ہے کہ مقبوضہ مغربی کنارے کے اریحا (جیریکو) کے علاقے میں ایک اسرائیلی آبادکار نے 60 سالہ فلسطینی خاتون فدہ محمد فوہیضات کو گولی مار کر ہلاک کر دیا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-17-6998-update",
+    "timestamp": "2026-11-17T05:20:18+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 187,
+    "headline": "",
+    "content": "<p>West Bank sources report that an Israeli settler shot and killed Fidda Muhammad Fuhaidat, a 60-year-old Palestinian woman, in the Jericho governorate of the occupied West Bank.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6995",
+    "timestamp": "2026-11-17T05:19:16+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-1.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-2.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-3.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<p>गाज़ा के सूत्रों के अनुसार, दक्षिणी गाज़ा पट्टी में खान युनूस के उत्तर में हमद सिटी के पास विस्थापितों के तंबुओं को निशाना बनाकर किए गए इज़राइली ड्रोन हमले में कई फ़लस्तीनी घायल हो गए हैं।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-1.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-2.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-3.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p>غزہ کے ذرائع کا کہنا ہے کہ جنوبی غزہ کی پٹی میں خان یونس کے شمال میں حمد سٹی کے قریب بے گھر افراد کے خیموں کو نشانہ بنا کر کیے گئے اسرائیلی ڈرون حملے میں کئی فلسطینی زخمی ہو گئے ہیں۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-17-6995-update",
+    "timestamp": "2026-11-17T05:19:16+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 192,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-1.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-2.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/17/gaza-sources-report-that-several-palestinians-were-5351-3.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Gaza sources report that several Palestinians were injured in an Israeli drone strike targeting the tents of displaced persons in the vicinity of Hamad City, north of Khan Younis, in the southern Gaza Strip.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6992",
+    "timestamp": "2026-11-16T13:02:37+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/jordan-has-banned-telegram-over-national-security-5350.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>जॉर्डन ने राष्ट्रीय सुरक्षा चिंताओं और अवैध तथा चरमपंथी सामग्री के प्रसार का हवाला देते हुए टेलीग्राम पर प्रतिबंध लगा दिया है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/jordan-has-banned-telegram-over-national-security-5350.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<p>اردن نے قومی سلامتی کے خدشات اور غیر قانونی اور انتہا پسندانہ مواد کی ترویج کا حوالہ دیتے ہوئے ٹیلیگرام پر پابندی عائد کر دی ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-16-6992-update",
+    "timestamp": "2026-11-16T13:02:37+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 3,
+    "views": 188,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/jordan-has-banned-telegram-over-national-security-5350.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Jordan has banned Telegram over national security concerns, citing the spread of illegal and extremist content.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6989",
+    "timestamp": "2026-11-16T12:58:29+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>इराक ने राष्ट्रीय सुरक्षा चिंताओं और स्थानीय कानूनों व नियमों का पालन करने में ऐप की विफलता का हवाला देते हुए टेलीग्राम पर प्रतिबंध लगा दिया है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>عراق نے قومی سلامتی کے خدشات اور مقامی قوانین اور ضوابط کی تعمیل کرنے میں ایپ کی ناکامی کا حوالہ دیتے ہوئے ٹیلی گرام پر پابندی عائد کر دی ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-16-6989-update",
+    "timestamp": "2026-11-16T12:58:29+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 168,
+    "headline": "",
+    "content": "<p>Iraq has banned Telegram, citing national security concerns and the app’s failure to comply with local laws and regulations.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6986",
+    "timestamp": "2026-11-16T04:36:23+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5347.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>अपनी नई आत्मकथा 'प्रॉमिस मी, अमेरिका' में जो बाइडेन ने गाजा युद्ध को संभालने के तरीके को लेकर बेंजामिन नेतन्याहू की आलोचना की है। उन्होंने नेतन्याहू पर इजराइल के दीर्घकालिक हितों से ज्यादा अपने राजनीतिक वजूद को प्राथमिकता देने का आरोप लगाया है।</p><p>बाइडेन ने लिखा, \"हमारे बीच ज्यादा भरोसा नहीं था। मुझे 'बीबी' (नेतन्याहू) की ट्रम्प जैसी प्रवृत्तियों की भी चिंता थी। वह सच्चाई के साथ खिलवाड़ कर सकते थे और अपनी निजी जरूरतों को पूरा करने के लिए लोकतांत्रिक संस्थाओं को मोड़ने से भी नहीं हिचकिचाते थे।\"</p><p>बाइडेन ने गाजा में इजराइली सैन्य अभियानों में आम नागरिकों के हताहत होने की बात को भी स्वीकार किया।</p><p>उन्होंने लिखा, \"बहुत सारे बेकसूर फिलिस्तीनी मारे गए। ऐसे लोगों को बहुत दर्द दिया गया जिनका हमास से कोई लेना-देना नहीं था... इस बात का बोझ आज भी मेरे दिल पर है।\"</p><p>स्रोत: डब्ल्यूएसजे</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5347.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p>اپنی نئی آپ بیتی 'پرام می، امریکہ' میں جو بائڈن نے غزہ کی جنگ سے نمٹنے کے طریقے پر بنجمن نیتن یاہو پر تنقید کی ہے اور ان پر الزام عائد کیا ہے کہ انہوں نے اسرائیل کے طویل المدتی مفادات پر اپنی سیاسی بقا کو ترجیح دی۔</p><p>بائڈن نے لکھا، \"ہمارے درمیان زیادہ بھروسا نہیں تھا۔ مجھے بیبی کے ٹرمپ جیسے رجحانات کے بارے میں بھی تشویش تھی۔ وہ سچائی کے ساتھ کھلواڑ کر سکتے تھے اور ذاتی ضروریات پوری کرنے کے لیے جمہوری اداروں کو موڑنے میں بھی عار محسوس نہیں کرتے تھے۔\"</p><p>بائڈن نے غزہ میں اسرائیل کی فوجی مہم کے دوران عام شہریوں کے جانی نقصان کا بھی اعتراف کیا۔</p><p>انہوں نے لکھا، \"بہت سے معصوم فلسطینی مارے گئے۔ ایسے لوگوں کو بے پناہ تکلیف دی گئی جن کا حماس سے کوئی تعلق نہیں تھا... اس کا بوجھ میرے ساتھ رہتا ہے۔\"</p><p>ماخذ: ڈبلیو ایس جے</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-16-6986-update",
+    "timestamp": "2026-11-16T04:36:23+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 171,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5347.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>In his new memoir, Promise Me, America, Joe Biden criticized Netanyahu over his handling of the war in Gaza, accusing him of prioritizing his political survival over Israel's long-term interests.</p><p>\"There wasn't a ton of trust. I was also worried about Bibi's Trump-like tendencies. He could play fast and loose with the truth, and thought nothing of bending democratic institutions to serve his personal needs,\" Biden wrote.</p><p>Biden also acknowledged the civilian toll of Israel's military campaign in Gaza.</p><p>\"Too many innocent Palestinians were killed. Too much pain was inflicted on people with no connection to Hamas…I carry that with me.\"</p><p>Source: WSJ</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6983",
+    "timestamp": "2026-11-16T04:36:00+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5346.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<p>अपने नए संस्मरण 'प्रॉमिस मी, अमेरिका' में जो बाइडेन ने बैठकों के दौरान पुतिन का जिक्र करते हुए उन्हें चिड़चिड़ा और उपेक्षापूर्ण बताया है और कहा कि वह \"एक किशोर की तरह\" व्यवहार कर रहे थे।</p><p>बाइडेन ने ज़ेलेंस्की की भी आलोचना की और लिखा कि वह \"हमारी निजी बातचीत में मूडी और जिद्दी हो सकते थे, और उतने आभारी नहीं थे जितनी मुझे उम्मीद थी।\"</p><p>उन्होंने कहा कि उन्होंने ट्रंप के कार्यभार संभालने से पहले पुतिन के साथ सीधी बातचीत को मंजूरी देने के ट्रंप की ट्रांजिशन टीम के अनुरोध को खारिज कर दिया था, क्योंकि उन्हें डर था कि इससे \"यूक्रेन की कीमत पर एक तरह का समर्पण\" हो सकता है।</p><p>स्रोत: डब्ल्यूएसजे</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5346.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p>اپنی نئی سوانح عمری 'پرامس می، امریکہ' میں جو بائڈن نے ملاقاتوں کے دوران پوتن کے بارے میں لکھا ہے کہ وہ چڑچڑے اور لاپرواہ رویے والے تھے، اور انہوں نے \"ایک نو عمر لڑکے کی طرح\" برتاؤ کیا۔</p><p>بائڈن نے زیلنسکی پر بھی تنقید کرتے ہوئے لکھا کہ وہ \"ہماری نجی بات چیت میں اکثر چڑچڑے اور ہٹ دھرم ہو جاتے تھے، اور اتنے شکر گزار نہیں تھے جتنا کہ مجھے ان سے شکر گزار ہونے کی توقع تھی۔\"</p><p>انہوں نے کہا کہ انہوں نے ٹرمپ کے عہدہ سنبھالنے سے پہلے پوتن کے ساتھ براہ راست مذاکرات کی اجازت دینے کے لیے ٹرمپ کی ٹرانزیشن ٹیم کی درخواست کو مسترد کر دیا تھا، کیونکہ انہیں خطرہ تھا کہ اس سے \"یوکرین کی قیمت پر ایک طرح کا سرنڈر\" ہو سکتا ہے۔</p><p>ماخذ: ڈبلیو ایس جے</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-16-6983-update",
+    "timestamp": "2026-11-16T04:36:00+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 150,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/16/in-his-new-memoir-promise-me-america-5346.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>In his new memoir, Promise Me, America, Joe Biden described Putin as petulant and dismissive during meetings, saying he behaved \"like a teenager.\"</p><p>Biden also criticized Zelensky, writing that he \"could be moody and stubborn in our private conversations, and not as grateful as I would have expected.\"</p><p>He said he rejected a request from Trump's transition team to authorize direct negotiations with Putin before Trump took office, fearing they would lead to \"a kind of surrender, at Ukraine's expense.\"</p><p>Source: WSJ</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6980",
+    "timestamp": "2026-11-15T14:28:12+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>हरियाणा के नूंह में कथित गोतस्करी के शक को लेकर पुलिस के साथ हुई एक मुठभेड़ में दो मुस्लिम युवकों की मौत हो गई है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>ہریانہ کے نُوں میں مبینہ گائے کی اسمگلنگ کے شبہ کو لے کر پولیس کے ساتھ ہونے والے ایک مقابلے میں دو مسلمان نوجوان جاں بحق ہو گئے ہیں۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6980-update",
+    "timestamp": "2026-11-15T14:28:12+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 168,
+    "headline": "",
+    "content": "<p>Two Muslim Men Killed in Alleged Police Encounter Over Suspected Cattle Smuggling in Haryana’s Nuh</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6977",
+    "timestamp": "2026-11-15T14:02:44+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 13,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>वाशिंगटन पोस्ट के अनुसार, अमेरिकी डेमोक्रेट्स डोनाल्ड ट्रंप, उनके परिवार और उनके प्रशासन से वित्तीय संबंधों को लेकर सऊदी अरब, यूएई और कतर की जांच कर सकते हैं। इस जांच के दायरे में बड़े सौदे, निवेश, कतर की ओर से ट्रंप को दिया गया 40 करोड़ डॉलर का लग्जरी विमान उपहार, और ट्रंप के बेटों तथा जैक विटकॉफ द्वारा स्थापित क्रिप्टो फर्म 'वर्ल्ड लिबर्टी फाइनेंशियल' में यूएई से जुड़ा 50 करोड़ डॉलर का निवेश शामिल है। डेमोक्रेट्स ने चेतावनी दी है कि इन लेन-देन से अमेरिका और खाड़ी देशों के रिश्तों में तनाव आ सकता है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>واشنگٹن پوسٹ کے مطابق امریکی ڈیموکریٹس ڈونلڈ ٹرمپ، ان کے خاندان اور ان کی انتظامیہ کے ساتھ مالی تعلقات پر سعودی عرب، یو اے ای اور قطر کی تحقیقات کر سکتے ہیں۔ اس جانچ پڑتال میں بڑے معاہدے، سرمایہ کاری، قطر کی جانب سے ٹرمپ کو دیے جانے والے 40 کروڑ ڈالر مالیت کے پرتعیش طیارے کا تحفہ، اور ٹرمپ کے بیٹوں اور زیک وٹکوف کی قائم کردہ کرپٹو فرم 'ورلڈ لبرٹی فنانشل' میں یو اے ای سے جڑی 50 کروڑ ڈالر کی سرمایہ کاری شامل ہے۔ ڈیموکریٹس نے خبردار کیا ہے کہ ان لین دین سے امریکہ اور خلیجی ممالک کے تعلقات میں تناؤ آ سکتا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6977-update",
+    "timestamp": "2026-11-15T14:02:44+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 165,
+    "headline": "",
+    "content": "<p>US Democrats may investigate Saudi Arabia, UAE, and Qatar over financial ties to Trump, his family, and his administration, per the Washington Post. Scrutiny includes major deals, investments, Qatar's $400 million luxury aircraft gift to Trump, and a $500 million UAE-linked investment in World Liberty Financial, a crypto firm founded by Trump's sons and Zach Witkoff. Democrats warn these dealings could strain US-Gulf relations.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6974",
+    "timestamp": "2026-11-15T07:32:11+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 8,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>एक रिपोर्ट के मुताबिक, 12 नवंबर को सिक्किम के ऊपर चीनी सेना का एक विमान कथित तौर पर भारतीय हवाई क्षेत्र में दाखिल हो गया और करीब 20 से 25 मिनट तक वहीं बना रहा। भारतीय वायु सेना (IAF) ने सुबह करीब 8 बजे लगभग 25,000 फीट की ऊंचाई पर इस विमान को पकड़ लिया और उसे चीनी सीमा में वापस लौटने के लिए बार-बार रेडियो चेतावनी जारी की।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>ایک رپورٹ کے مطابق، 12 نومبر کو سِکّم کے اوپر چینی فوج کا ایک طیارہ مبینہ طور پر ہندوستانی فضائی حدود میں داخل ہو گیا اور تقریباً 20 سے 25 منٹ تک وہیں موجود رہا۔ ہندوستانی فضائیہ (IAF) نے صبح تقریباً 8 بجے تقریباً 25,000 فٹ کی بلندی پر اس طیارے کا پتہ لگایا اور اسے چینی علاقے میں واپس جانے کے لیے بار بار ریڈیو کے ذریعے وارننگ دی۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6974-update",
+    "timestamp": "2026-11-15T07:32:11+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 171,
+    "headline": "",
+    "content": "<p>A Chinese military aircraft reportedly entered Indian airspace over Sikkim on November 12 and remained in the area for approximately 20–25 minutes, according to a report. The Indian Air Force (IAF) reportedly detected the aircraft around 8 am at an altitude of approximately 25,000 feet and issued repeated radio warnings asking it to return to Chinese territory.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6971",
+    "timestamp": "2026-11-15T07:31:47+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 8,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/texas-gov-elect-gina-hinojosa-has-vowed-to-5342.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<p>टेक्सास की नवनिर्वाचित गवर्नर जीना हिइनोजोसा ने कसम खाई है कि वे जाइंट काउंसिल ऑन अमेरिकन-इस्लामिक रिलेशंस (CAIR) पर जाने वाले रिपब्लिकन गवर्नर ग्रेग एबॉट द्वारा लगाए गए आतंकवादी दर्जे को खत्म कर देंगी।</p><p>स्रोत: वाशिंगटन पोस्ट</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/texas-gov-elect-gina-hinojosa-has-vowed-to-5342.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p> کی نومنتخب گورنر جینا ہینوج نے عہد کیا ہے کہ وہ رخصت ہونے والے ریپبلکن گورنر گریگ ایبٹ کی جانب سے کونسل آن امریکن اسلامک ریلیشنز (CAIR) پر لگائے گئے دہشت گرد تنظیم کے درجے کو ہٹا دیں گی۔</p><p>ماخذ: واشنگٹن پوسٹ</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6971-update",
+    "timestamp": "2026-11-15T07:31:47+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 170,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/texas-gov-elect-gina-hinojosa-has-vowed-to-5342.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Texas Gov.-elect Gina Hinojosa has vowed to remove the terrorist designation imposed on the Council on American-Islamic Relations (CAIR) by outgoing Republican Gov. Greg Abbott.</p><p>Source: WaPo</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6968",
+    "timestamp": "2026-11-15T07:30:01+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 8,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>एनवीडिया के सीईओ जेनसेन हुआंग के इस्तीफे के बाद, एलन मस्क समेत 43,000 से अधिक लोगों ने एक याचिका पर हस्ताक्षर किए हैं जिसमें उन्हें वापस लाने की मांग की गई है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>اینویڈیا کے سی ای او جنیسن ہوانگ کے استعفے کے بعد، ایلن مسک سمیت 43,000 سے زائد افراد نے ایک پٹیشن پر دستخط کیے ہیں جس میں انہیں واپس لانے کی درخواست کی گئی ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6968-update",
+    "timestamp": "2026-11-15T07:30:01+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 163,
+    "headline": "",
+    "content": "<p>More than 43,000 people including Elon Musk have signed a petition asking Nvidia to bring back Jensen Huang as CEO after his resignation.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6965",
+    "timestamp": "2026-11-15T07:24:44+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 8,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>पेंटागन यूरोप में अपने लगभग 80,000 सैनिकों में से केवल करीब 5,000 सैनिकों को हटाने पर विचार कर रहा है, जो नाटो सहयोगियों द्वारा शुरुआत में आशंका जताई गई 25,000 की संख्या से काफी कम है।</p><p>इस बदलाव की वजह यूरोपीय देशों द्वारा रक्षा खर्च बढ़ाना और ईरान के खिलाफ चल रहे युद्ध के लिए वाशिंगटन का यूरोपीय सैन्य अड्डों पर निर्भर रहना है।</p><p>अधिकांश कटौतियों का निशाना जर्मनी बन सकता है, जबकि नाटो के पूर्वी मोर्चे को और मजबूत किया जा सकता है।</p><p>पिट हेगसेथ के 1 दिसंबर को ट्रंप को अपनी अंतिम सिफारिशें सौंपने की उम्मीद है।</p><p>स्रोत: ब्लूमबर्ग</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>پینٹاگون یورپ میں اپنے تقریباً 80,000 فوجیوں میں سے صرف تقریباً 5,000 فوجیوں کو ہٹانے پر غور کر رہا ہے، جو ناٹو کے اتحادیوں کی طرف سے شروع میں ظاہر کیے گئے 25,000 کے خدشے سے کہیں کم ہے۔</p><p>اس تبدیلی کی وجہ یورپی ممالک کا دفاعی اخراجات بڑھانا اور ایران کے خلاف جاری جنگ کے لیے واشنگٹن کا یورپی اڈوں پر انحصار ہے۔</p><p>زیادہ تر کٹوتیاں جرمنی کو نشانہ بنا سکتی ہیں، جب کہ ناٹو کے مشرقی محاذ کو مزید مضبوط کیا جا سکتا ہے۔</p><p>پیٹ ہیگسیتھ کی طرف سے یکم دسمبر کو ٹرمپ کو آخری سفارشات پیش کیے جانے کی توقع ہے۔</p><p>: بلومبرگ (ماخذ: بلوم)</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6965-update",
+    "timestamp": "2026-11-15T07:24:44+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 144,
+    "headline": "",
+    "content": "<p>The Pentagon is considering cutting only about 5,000 of its roughly 80,000 troops in Europe, far fewer than the 25,000 initially feared by NATO allies.</p><p>The shift reflects increased European defense spending and Washington’s reliance on European bases for its ongoing war against Iran.</p><p>Most reductions would target Germany, while NATO’s eastern flank could be reinforced.</p><p>Pete Hegseth is expected to submit final recommendations to Trump on December 1.</p><p>Source: Bloomberg</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "6962",
+    "timestamp": "2026-11-15T07:24:33+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 8,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "रोमानिया ने इज़राइल की एल्बिट सिस्टम्स के समय पर ड्रोन न देने पर लगभग 10 करोड़ यूरो का जुर्माना लगाया है।",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/romania-had-accrued-about-100-million-in-5339.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>रोमानिया ने पहले वॉचकीपर एक्स सिस्टम के लिए लगभग 30 करोड़ लेई का एडवांस भुगतान किया था और उसे अभी तक एक भी विमान नहीं मिला है।</p>"
+      },
+      "ur": {
+        "headline": "رومانیہ نے اسرائیل کی ایلبیٹ سسٹمز کے وقت پر ڈرون فراہم نہ کرنے پر تقریباً 10 کروڑ یورو کا جرمانہ عائد کیا ہے۔",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/romania-had-accrued-about-100-million-in-5339.webp\" alt=\"نمنم تصویر\">\n<figcaption>نمنم تصویر</figcaption>\n</figure>\n\n<p>رومانیہ نے پہلے واچ کیپر ایکس سسٹمز کے لیے تقریباً 30 کروڑ لی کا ایڈوانس ادا کیا تھا اور اسے اب تک ایک بھی طیارہ نہیں ملا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-15-6962-romania-had-accrued-about--100-million-i",
+    "timestamp": "2026-11-15T07:24:33+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 2,
+    "views": 141,
+    "headline": "Romania had accrued about €100 million in delay penalties on Israeli Elbit Systems’ undelivered Watchkeeper X drones.",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/15/romania-had-accrued-about-100-million-in-5339.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Romania had paid an advance of nearly 300 million lei for the first Watchkeeper X systems and had still not received a single aircraft.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "6959",
     "timestamp": "2026-11-14T08:02:46+00:00",
     "author_name": "TMP Live Team",
