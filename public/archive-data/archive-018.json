@@ -1,5 +1,42 @@
 [
   {
+    "id": "7064",
+    "timestamp": "2026-11-20T13:50:38+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 12,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "गाज़ा से सूत्र:",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/20/gaza-sources-palestinian-ahmed-abu-armana-was-5385.webp\" alt=\"Featured Image\">\n<figcaption>फर्स्टर्ड इमेज</figcaption>\n</figure>\n\n<p>परसों मध्य गाज़ा पट्टी में अल-बुरीज शरणार्थी शिविर के उत्तर-पश्चिम में अबू हुजैरा स्टेशन के पूर्व में हुई बमबारी में फिलिस्तीनी अहमद अबू अरमाना मारे गए।</p>"
+      },
+      "ur": {
+        "headline": "غزہ کے ذرائع:",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/20/gaza-sources-palestinian-ahmed-abu-armana-was-5385.webp\" alt=\"Featured Image\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<p>پرانی غزه پٹی میں البريج پناہ گزین کیمپ کے شمال مغرب میں ابو حجیر اسٹیشن کے مشرق میں ہونے والی بمباری میں فلسطینی احمد ابو ار پرسو جاں بحق ہو گئے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-20-7064-gaza-sources-",
+    "timestamp": "2026-11-20T13:50:38+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 194,
+    "headline": "Gaza sources:",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/20/gaza-sources-palestinian-ahmed-abu-armana-was-5385.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Palestinian Ahmed Abu Armana was killed by bombing east of Abu Hujair station,</p><p>north-west of al-Bureij refugee camp, central Gaza Strip, the day before yesterday.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7061",
     "timestamp": "2026-11-20T04:23:36+00:00",
     "author_name": "TMP Live Team",
