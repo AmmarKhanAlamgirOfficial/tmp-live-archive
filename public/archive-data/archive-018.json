@@ -1,5 +1,153 @@
 [
   {
+    "id": "7130",
+    "timestamp": "2026-11-23T04:45:06+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 17,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>21 नवंबर को हरियाणा के हिसार जिले के भोजराज गांव के पास एक सैन्य अभ्यास के दौरान अनजाने में एक टैंक के नीचे आने से भारतीय सेना के दो जवानों की मौत हो गई। बताया जा रहा है कि धूल का घना गुबार छा जाने की वजह से दृश्यता काफी कम हो गई थी, जिसके चलते टैंक चालक को जमीन पर तैनात दोनों सैनिक दिखाई नहीं दिए। इस अभ्यास में लगभग 32 टैंक शामिल थे। मृतकों की पहचान नायक मनीष कुमार और नायक अंकुश कुमार के रूप में हुई है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>21 نومبر کو ہریاناکے ضلع حصار کے گاؤں بھوجراج کے قریب ایک فوجی مشق کے دوران انجانے میں ایک ٹینک کے نیچے آ کر ہندوستانی فوج کے دو جوان جاں بحق ہو گئے۔ بتایا جاتا ہے کہ دھول کا گہرا غبار چھا جانے کی وجہ سے حدِ نگاہ کافی کم ہو گئی تھی، جس کی وجہ سے ٹینک کے ڈرائیور کو زمین پر موجود دونوں فوجی دکھائی نہیں دیے۔ اس مشق میں تقریباً 32 ٹینک شامل تھے۔ جاں بحق ہونے والوں کی شناخت نائیک منیش کمار اور نائیک انکوش کمار کے طور پر کی گئی ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-23-7130-update",
+    "timestamp": "2026-11-23T04:45:06+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 226,
+    "headline": "",
+    "content": "<p>Two Indian Army personnel were killed when a tank inadvertently ran over them during a military exercise near Bhojraj village in Hisar district, Haryana, on November 21. A dense cloud of dust reportedly reduced visibility, preventing the tank driver from observing the two soldiers positioned on the ground. The exercise involved approximately 32 tanks. The deceased were identified as Naik Manish Kumar and Naik Ankush Kumar.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7127",
+    "timestamp": "2026-11-23T04:43:43+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 17,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/sargan-3000-seawolf-usvs-were-used-in-5424.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>लीबिया के तट के पास रूसी व्यापारी जहाजों पर हुए यूक्रेनी हमले में सरगन 3000 (सीवुल्फ) मानवरहित सतही जहाजों (USV) का इस्तेमाल किया गया। इससे पहले, पहले से ज्ञात यूजीवी-से-यूजीवी मुकाबले में एक सरगन ने रूसी मानवरहित जहाज को तबाह कर दिया था।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/sargan-3000-seawolf-usvs-were-used-in-5424.webp\" alt=\"نمنم تصویر\">\n<figcaption>نمنم تصویر</figcaption>\n</figure>\n\n<p>لیبیا کے ساحل کے قریب روسی تجارتی بحری جہازوں پر ہونے والے یوکرینی حملے میں سرگن 3000 (سی وولف) بغیر پائلٹ کے سمندری جہازوں (USVs) کا استعمال کیا گیا۔ اس سے پہلے، یو ایس وی اور یو ایس وی کے درمیان ہونے والے پہلے معلوم مقابلے میں ایک سرگن نے روسی بغیر پائلٹ کے جہاز کو تباہ کر دیا تھا۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-23-7127-update",
+    "timestamp": "2026-11-23T04:43:43+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 218,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/sargan-3000-seawolf-usvs-were-used-in-5424.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Sargan 3000 (SeaWolf) USVs were used in the Ukrainian attack on Russian merchant vessels off Libya. Previously, a Sargan destroyed a Russian USV in the first known USV-on-USV engagement.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7124",
+    "timestamp": "2026-11-23T04:10:10+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 15,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/nidal-khaled-hassan-al-sharif-a-35-year-old-palest-5423.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>खान यूनिस को निशाना बनाकर किए गए एक इजरायली हवाई हमले में घायल हुए राफा के 35 वर्षीय फलस्तीनी निवासी निदाल खालिद हसन अल-शरीफ का निधन हो गया है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/nidal-khaled-hassan-al-sharif-a-35-year-old-palest-5423.webp\" alt=\"نمنم تصویر\">\n<figcaption>نمنم تصویر</figcaption>\n</figure>\n\n<p>خان یونس کو نشانہ بنانے والے ایک اسرائیلی فضائی حملے میں زخمی ہونے والے رفح کے 35 سالہ فلسطینی رہائشی نضال خالد حسن الشریف انتقال کر گئے ہیں۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-23-7124-update",
+    "timestamp": "2026-11-23T04:10:10+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 199,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/nidal-khaled-hassan-al-sharif-a-35-year-old-palest-5423.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Nidal Khaled Hassan al-Sharif, a 35-year-old Palestinian resident of Rafah, has passed away due to injuries sustained in an Israeli airstrike targeting Khan Younis.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7121",
+    "timestamp": "2026-11-23T03:57:27+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 15,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-1.webp\" alt=\"फ़ीचर इमेज\">\n<figcaption>फ़ीचर इमेज</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-2.webp\" alt=\"फ़ीचर इमेज\">\n<figcaption>फ़ीचर इमेज</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-3.webp\" alt=\"फ़ीचर इमेज\">\n<figcaption>फ़ीचर इमेज</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-4.webp\" alt=\"फ़ीचर इमेज\">\n<figcaption>फ़ीचर इमेज</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-5.webp\" alt=\"फ़ीचर इमेज\">\n<figcaption>फ़ीचर इमेज</figcaption>\n</figure>\n\n<p>गाज़ा क्रॉसिंग्स और बॉर्डर अथॉरिटी की रिपोर्ट के मुताबिक, आज रविवार को 23 मरीज़ों और 23 तीमारदारों समेत कुल 46 मुसाफ़िर रफ़ा बॉर्डर के ज़रिए बाहर गए हैं। इसके अलावा, 46 मुसाफ़िर वापस गाज़ा पट्टी लौट आए हैं।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-1.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-2.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-3.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-4.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-5.webp\" alt=\"نمایاں تصویر\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<p>غزہ کراسنگز اینڈ بارڈرز اتھارٹی کی رپورٹ کے مطابق، آج اتوار کے روز 23 مریضوں اور 23 لواحقین پر مشتمل 46 مسافر رفح گزرگاہ کے راستے روانہ ہوئے ہیں۔ اس کے علاوہ 46 مسافر واپس غزہ کی پٹی میں لوٹ آئے ہیں۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-11-23-7121-update",
+    "timestamp": "2026-11-23T03:57:27+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 192,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-1.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-2.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-3.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-4.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/11/23/the-gaza-crossings-and-borders-authority-reports-5418-5.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>The Gaza Crossings and Borders Authority reports that 46 travelers, consisting of 23 patients and 23 companions, departed through the Rafah crossing today, Sunday. Additionally, 46 travelers returned to the Gaza Strip.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7118",
     "timestamp": "2026-11-23T03:56:29+00:00",
     "author_name": "TMP Live Team",
