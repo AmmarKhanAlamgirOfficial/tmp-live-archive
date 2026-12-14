@@ -1,0 +1,76 @@
+[
+  {
+    "id": "7203",
+    "timestamp": "2026-12-01T09:34:09+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 22,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>कब्जे वाले वेस्ट बैंक में रामल्लाह के पूर्व में स्थित तयबेह शहर में “इजरायली” बसने वालों ने एक चर्च में आग लगा दी और आबौद गाँव में एक अन्य चर्च के पादरी की गाड़ी को भी आग के हवाले कर दिया।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>مقبوضہ مغربی کنارے میں رام اللہ کے مشرق میں واقع قصبے طیبہ میں \"اسرائیلی\" آباد کاروں نے ایک چرچ اور عابود گاؤں میں ایک دوسرے چرچ کے پادری کی گاڑی کو آگ لگا دی۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-01-7203-update",
+    "timestamp": "2026-12-01T09:34:09+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 112,
+    "headline": "",
+    "content": "<p>“Israeli” settlers set fire to a church in the town of Taybeh and a vehicle belonging to a pastor of another church in the village of Aboud, east of Ramallah, in the occupied West Bank.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7200",
+    "timestamp": "2026-12-01T09:31:02+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 23,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>तुर्की के रक्षा मंत्री यासार गुलेर ने कहा है कि अंकारा रूसी एस-400 एयर डिफेंस सिस्टम के मालिकाना हक को छोड़ने के लिए तैयार है और उन्हें उम्मीद है कि F-35 प्रोग्राम से तुर्की को बाहर किए जाने को लेकर चल रहा विवाद जल्द ही सुलझ जाएगा। उन्होंने वॉशिंगटन में अमेरिका के रक्षा सचिव पीट हेगसेथ के साथ मुलाकात के बाद यह बात कही। इसके अलावा, तुर्की अमेरिका से CAATSA प्रतिबंधों को हटाने और F-35 प्रोग्राम में फिर से शामिल किए जाने की मांग कर रहा है, जिसमें उसके 100 फाइटर जेट्स के पुराने ऑर्डर को पूरा करना भी शामिल है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>ترکی کے وزیر دفاع یاشار فیدان نے بیان دیا ہے کہ انقرہ روسی ایس 400 فضائی دفاعی نظام کی ملکیت چھوڑنے کے لیے تیار ہے اور اسے توقع ہے کہ ایف 35 پروگرام سے ترکی کی بے دخلی کا تنازع مستقبل قریب میں حل ہو جائے گا۔ یہ بیانات یاشار فیدان کی واشنگتن میں امریکہ کے وزیر دفاع پیٹ ہیگسیٹھ سے ملاقات کے بعد سامنے آئے۔ اس کے علاوہ ترکی امریکہ کی جانب سے لگائی گئی کاٹسسا (CAATSA) پابندیوں کے خاتمے اور ایف 35 پروگرام میں اپنی بحالی کا خواہاں ہے، جس میں 100 طیاروں کے اپنے اصل آرڈر کی تکمیل بھی شامل ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-01-7200-update",
+    "timestamp": "2026-12-01T09:31:02+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 112,
+    "headline": "",
+    "content": "<p>Turkish Defense Minister Yaşar Güler has stated that Ankara is prepared to relinquish ownership of the Russian S-400 air defense systems and anticipates that the dispute regarding Turkey’s exclusion from the F-35 program will be resolved in the near future. These remarks were made following Güler’s meeting with United States Secretary of Defense Pete Hegseth in Washington. Additionally, Turkey is seeking the lifting of U.S. CAATSA sanctions and reinstatement into the F-35 program, including the fulfillment of its original order for 100 aircraft.</p>",
+    "lang": "en",
+    "translations": {}
+  }
+]
