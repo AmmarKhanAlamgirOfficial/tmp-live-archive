@@ -1,5 +1,116 @@
 [
   {
+    "id": "7242",
+    "timestamp": "2026-12-02T09:34:03+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 27,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/02/israeli-police-minister-itamar-ben-gvir-announced--5481.webp\" alt=\"फीचर्ड इमेज\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>इजरायल के पुलिस मंत्री इतामार बेन-ग्वीर ने ऐलान किया है कि कादरी समारा नए बनाए गए मौत की सजा वाले विंग में भेजे जाने वाले पहले फिलिस्तीनी कैदी बन गए हैं।</p><p>यह कदम इजरायली संसद (नेसेट) द्वारा 30 मार्च, 2026 को फिलिस्तीनी कैदियों को मौत की सजा दिए जाने वाले कानून को पास करने के बाद उठाया गया है। इससे पहले नेसेट की सुरक्षा समिति ने इसे मंजूरी दी थी।</p><p>अप्रैल 2026 में, संयुक्त राष्ट्र (UN) के मानवाधिकार विशेषज्ञों ने कहा था कि इजरायल का मौत की सजा का यह कानून फिलिस्तीनियों के साथ भेदभाव करके अंतरराष्ट्रीय मानवाधिकार के नियमों का उल्लंघन करता है। साथ ही, यह जीने के अधिकार, कानून के सामने बराबरी और निष्पक्ष सुनवाई के अधिकारों को भी कमजोर करता है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/02/israeli-police-minister-itamar-ben-gvir-announced--5481.webp\" alt=\"نم نمایاں تصویر\">\n<figcaption>نم نمایاں تصویر</figcaption>\n</figure>\n\n<p>اسرائیل کے پولیس کے وزیر ایتامار بن گویر نے اعلان کیا ہے کہ قادری سمارہ موت کی سزا کے لیے حال ہی میں بنائے گئے وارڈ میں منتقل کیے جانے والے پہلے فلسطینی قیدی بن گئے ہیں۔</p><p>یہ قدم اسرائیلی پارلیمنٹ (کنیست) کی جانب سے 30 مارچ 2026ء کو اس قانون کی منظوری کے بعد اٹھایا گیا ہے، جو کنیست کی سلامتی کمیٹی سے منظوری ملنے کے بعد فلسطینی قیدیوں کو سزائے موت دینے کی اجازت دیتا ہے۔</p><p>اپریل 2026ء میں اقوام متحدہ کے انسانی حقوق کے ماہرین نے بیان دیا تھا کہ اسرائیل کا سزائے موت کا قانون فلسطینیوں کے ساتھ امتیازی سلوک روا رکھ کر اور زندگی کے حق، قانون کے سامنے برابری اور منصفانہ ٹرائل کے حقوق کو مجروح کر کے بین الاقوامی انسانی حقوق کی ذمہ داریوں کی خلاف ورزی کرتا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-02-7242-update",
+    "timestamp": "2026-12-02T09:34:03+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 127,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/02/israeli-police-minister-itamar-ben-gvir-announced--5481.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Israeli Police Minister Itamar Ben-Gvir announced that Qadri Samara has become the first Palestinian detainee transferred to a newly established death penalty wing.</p><p>The move follows the Israeli Knesset’s passage of legislation allowing the execution of Palestinian detainees on March 30, 2026, following its approval by the Knesset’s Security Committee.</p><p>In April 2026, UN human rights experts stated that the Israeli death penalty law violates international human rights obligations by discriminating against Palestinians and undermining the rights to life, equality before the law, and a fair trial.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7239",
+    "timestamp": "2026-12-02T09:30:50+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 26,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>सऊदी अरब के नेतृत्व वाले गठबंधन ने घोषणा की है कि वायु रक्षा प्रणालियों ने सऊदी अरब के पश्चिमी क्षेत्र के ऊपर एक हौथी ड्रोन को रोककर हवा में ही नष्ट कर दिया।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>سعودی اتحاد نے اعلان کیا ہے کہ فضائی دفاعی نظام نے سعودی عرب کے مغربی خطے کے اوپر ایک حوثی ڈرون کو روکا اور اسے تباہ کر دیا۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-02-7239-update",
+    "timestamp": "2026-12-02T09:30:50+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 128,
+    "headline": "",
+    "content": "<p>The Saudi-led coalition announced that air defenses intercepted and destroyed a Houthi drone over Saudi Arabia's western region.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7236",
+    "timestamp": "2026-12-02T09:30:33+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 26,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "होर्मुज जलडमरूमध्य में नियमों का उल्लंघन करने वाले दो और तेल टैंकरों में लगी आग: आईआरजीसी नौसेना",
+        "content": "<p>आईआरएनए की रिपोर्ट के अनुसार, इस्लामिक रिवोल्यूशन गार्ड्स कॉर्प्स (आईआरजीसी) की नौसेना ने ऐलान किया है कि होर्मुज जलडमरूमध्य में नौसैनिक खदानों (नवल माइन्स) से टकराने के बाद नियमों का उल्लंघन करने वाले दो तेल टैंकरों में आग लग गई।</p>"
+      },
+      "ur": {
+        "headline": "تضاد ورزی کرنے والے دو اور تیل کے ٹینکرز آبنائے ہرمز میں آگ کی زد میں آ گئے: آئی آر جی سی نیوی",
+        "content": "<p>ارنا کی رپورٹ کے مطابق، پاسدارانِ انقلاب اسلامی (آئی آر جی سی) کی نیوی نے اعلان کیا ہے کہ آبنائے ہرمز میں سمندری بارودی سرنگوں سے ٹکرانے کے بعد قواعد کی خلاف ورزی کرنے والے دو تیل کے ٹینکروں میں آگ لگ گئی۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-02-7236-two-more-violating-oil-tankers-catch-fir",
+    "timestamp": "2026-12-02T09:30:33+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 128,
+    "headline": "Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy",
+    "content": "<p>IRNA Reported The Islamic Revolution Guards Corps (IRGC) Navy has announced that two violating oil tankers caught fire after striking naval mines in the Strait of Hormuz.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7233",
     "timestamp": "2026-12-02T09:28:41+00:00",
     "author_name": "TMP Live Team",
