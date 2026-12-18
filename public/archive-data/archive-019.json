@@ -1,5 +1,79 @@
 [
   {
+    "id": "7285",
+    "timestamp": "2026-12-03T14:25:14+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 24,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>एपी से बात करने वाले तीन अधिकारियों के अनुसार, गुरुवार को सऊदी अरब में एक सैन्य अड्डे पर हाउती (अंसारुल्लाह) के हमले के बाद कम से कम चार सीरियाई सैन्य कर्मियों की मौत हो गई और कई अन्य घायल हो गए। सीरियाई रक्षा मंत्रालय ने इस बात की पुष्टि नहीं की है कि ये मौतें हाउती हमले के कारण हुईं, बल्कि इसके बजाय इन्हें \"सैन्य अभ्यास के दौरान हुए एक हादसे\" का नतीजा बताया है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>خبر رساں ادارے اے پی سے بات کرنے والے تین عہدیداروں کے مطابق، جمعرات کے روز سعودی عرب میں ایک فوجی اڈے پر حوثی (انصار اللہ) کے حملے کے بعد کم از کم چار شامی فوجی اہلکار جاں بحق اور کئی دیگر زخمی ہو گئے۔ شامی وزارتِ دفاع نے اس بات کی تصدیق نہیں کی ہے کہ یہ ہلاکتیں حوثی حملے کی وجہ سے ہوئیں، بلکہ اس کے برعکس انہیں \"فوجی مشق کے دوران ایک حادثے\" کا نتیجہ قرار دیا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-7285-update",
+    "timestamp": "2026-12-03T14:25:14+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 138,
+    "headline": "",
+    "content": "<p>At least four Syrian military personnel were killed and several others were injured on Thursday following a Houthi (Ansarallah) attack on a military base in Saudi Arabia, according to three officials who spoke to AP. The Syrian Ministry of Defense has not confirmed that the fatalities resulted from a Houthi strike, instead attributing them to \"an accident during a military exercise.\"</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7282",
+    "timestamp": "2026-12-03T14:24:08+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 23,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<p>सीरियाई रक्षा मंत्रालय ने घोषणा की है कि आज सुबह सऊदी अरब के एक नौसैनिक अड्डे पर सैन्य अभ्यास के दौरान एक दुर्घटना में कई सीरियाई सैन्य अधिकारियों की मौत हो गई और कुछ अन्य घायल हो गए। सीरियाई प्रतिनिधिमंडल दमिश्क और रियाद के बीच हुए एक सहयोग समझौते के तहत सैन्य आदान-प्रदान के हिस्से के रूप में इस प्रशिक्षण का अवलोकन कर रहा था।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<p>شامی وزارتِ دفاع نے اعلان کیا ہے کہ آج صبح سعودی عرب کے ایک بحری اڈے پر فوجی مشق کے دوران ایک حادثے میں کئی شامی فوجی افسران جاں بحق اور دیگر زخمی ہو گئے۔ شامی وفد دمشق اور ریاض کے درمیان ایک تعاون کے معاہدے کے تحت ہونے والے فوجی تبادلوں کے سلسلے میں اس تربیت کا مشاہدہ کر رہا تھا۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-7282-update",
+    "timestamp": "2026-12-03T14:24:08+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 136,
+    "headline": "",
+    "content": "<p>The Syrian Ministry of Defense announced that several Syrian military officers were killed and others injured in an accident during a military exercise at a Saudi naval base earlier today. The Syrian delegation was observing the training as part of military exchanges conducted under a cooperation agreement between Damascus and Riyadh.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7279",
     "timestamp": "2026-12-03T10:30:59+00:00",
     "author_name": "TMP Live Team",
