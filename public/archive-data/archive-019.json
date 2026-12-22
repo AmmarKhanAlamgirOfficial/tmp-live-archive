@@ -1,5 +1,79 @@
 [
   {
+    "id": "7300",
+    "timestamp": "2026-12-04T11:33:18.008063+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 7,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<div class=\"embed-container\">\n<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://twitter.com/i/status/2128712949661675919\"></a></blockquote>\n\nखास वीडियो"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<div class=\"embed-container\">\n<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://twitter.com/i/status/2128712949661675919\"></a></blockquote>\n\nخاص ویڈیو"
+      }
+    }
+  },
+  {
+    "id": "2026-12-04-7300-update",
+    "timestamp": "2026-12-04T11:33:18.008063+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 195,
+    "headline": "",
+    "content": "<div class=\"embed-container\">\n<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://twitter.com/i/status/2128712949661675919\"></a></blockquote>\n\nFeatured Video",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7297",
+    "timestamp": "2026-12-03T16:26:11+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 25,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/03/saudi-arabias-benchmark-index-recovered-from-initi-5502.webp\" alt=\"Featured Image\">\n<figcaption>फीचर्ड इमेज</figcaption>\n</figure>\n\n<p>गुरुवार को शुरुआती नुकसान से उबरते हुए सउदी अरब का बेंचमार्क इंडेक्स 0.2 फीसदी की बढ़त के साथ बंद हुआ। एसीडब्ल्यूए पावर (ACWA Power) और Banque Saudi Fransi के शेयरों में आई तेजी से बाजार को सहारा मिला। कतर का सूचकांक 0.3 फीसदी बढ़ा, जबकि सार्वजनिक अवकाश के कारण संयुक्त अरब अमीरात (UAE) के बाजार बंद रहे। खाड़ी क्षेत्र के बाहर, मिस्र का बेंचमार्क इंडेक्स 0.4 फीसदी गिर गया, क्योंकि देश के गैर-तेल निजी क्षेत्र में मंदी और गहरी हो गई है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/03/saudi-arabias-benchmark-index-recovered-from-initi-5502.webp\" alt=\"Featured Image\">\n<figcaption>نمایاں تصویر</figcaption>\n</figure>\n\n<p>جمعرات کو سعودی عرب کا بینچ مارک انڈیکس ابتدائی نقصان سے سنبھل کر 0.2 فیصد اضافے کے ساتھ بند ہوا۔ اے سی ڈبلیو اے پاور (ACWA Power) اور Banque Saudi Fransi کے حصص میں تیزی کی وجہ سے بازار کو سہارا ملا۔ قطر کا انڈیکس 0.3 فیصد بڑھ گیا جبکہ عام تعطیل کی وجہ سے متحدہ عرب امارات (UAE) کے بازار بند رہے۔ خلیجی خطے سے باہر، مصر کا بینچ مارک انڈیکس 0.4 فیصد گر گیا کیونکہ ملک کے غیر تیل نجی شعبے میں مندی میں مزید تیزی آ گئی ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-03-7297-update",
+    "timestamp": "2026-12-03T16:26:11+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 159,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/03/saudi-arabias-benchmark-index-recovered-from-initi-5502.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Saudi Arabia’s benchmark index recovered from initial losses to close 0.2% higher on Thursday, bolstered by gains in ACWA Power and Banque Saudi Fransi. Qatar’s index increased by 0.3%, whereas UAE markets remained closed in observance of a public holiday. Beyond the Gulf region, Egypt’s benchmark index declined by 0.4% as the downturn in the country’s non-oil private sector intensified.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7294",
     "timestamp": "2026-12-03T16:25:36+00:00",
     "author_name": "TMP Live Team",
