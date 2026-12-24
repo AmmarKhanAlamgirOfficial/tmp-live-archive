@@ -1,5 +1,79 @@
 [
   {
+    "id": "7354",
+    "timestamp": "2026-12-09T13:37:29+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 37,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/bangladesh-has-confirmed-a-second-case-of-5526.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>बांग्लादेश में एमपॉक्स का दूसरा मामला सामने आने की पुष्टि हुई है, जिसके बाद अधिकारियों ने सरकारी अस्पतालों को हाई अलर्ट पर रख दिया है और देश के प्रवेश द्वारों पर स्वास्थ्य जांच को और सख्त कर दिया है।</p><p>स्वास्थ्य और परिवार कल्याण मंत्री सरदार मोहम्मद सखावत हुसैन ने बुधवार को यह घोषणा की कि मंगलवार को एक और संक्रमण का पता चला है और मरीज का इलाज पहले ही शुरू हो चुका है।</p>"
+      },
+      "ur": {
+        "headline": "",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/bangladesh-has-confirmed-a-second-case-of-5526.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>بنگلہ دیش میں ایم پاکس کے دوسرے کیس کی تصدیق ہو گئی ہے، جس کے بعد حکام نے سرکاری اسپتالوں کو ہائی الرٹ پر رکھتے ہوئے ملک کے داخلی راستوں پر صحت سے متعلق جانچ پڑتال مزید سخت کر دی ہے۔</p><p>وزیر صحت و خاندانی بہبود سردار محمد سقاوت حسین نے بدھ کے روز اعلان کیا کہ منگل کے روز ایک اور انفیکشن کا پتہ چلا ہے اور مریض کا علاج پہلے ہی شروع ہو چکا ہے۔</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-09-7354-update",
+    "timestamp": "2026-12-09T13:37:29+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 142,
+    "headline": "",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/bangladesh-has-confirmed-a-second-case-of-5526.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>Bangladesh has confirmed a second case of mpox, prompting authorities to place government hospitals on high alert and strengthen health screening at the country’s entry points.</p><p>Health and Family Welfare Minister Sardar Md. Sakhawat Husain announced on Wednesday that another infection had been detected on Tuesday and that the patient had already begun receiving treatment.</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
+    "id": "7351",
+    "timestamp": "2026-12-09T13:33:25+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 0,
+    "views": 39,
+    "headline": "",
+    "content": "",
+    "lang": "en",
+    "translations": {
+      "hi": {
+        "headline": "कजाखस्तान ने रूस के रास्ते क्रोम अयस्क के निर्बाध पारगमन की मांग की",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/kazakhstan-seeks-uninterrupted-chrome-ore-transit--5525.webp\" alt=\"विशेष छवि\">\n<figcaption>विशेष छवि</figcaption>\n</figure>\n\n<p>- एसएमएम (SMM)</p>"
+      },
+      "ur": {
+        "headline": "قازقستان نے روس کے راستے کروم ایسک کی بلا تعطل ترسیل کا مطالبہ کیا ہے",
+        "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/kazakhstan-seeks-uninterrupted-chrome-ore-transit--5525.webp\" alt=\"نمنم تصویر\">\n<figcaption>نمنم تصویر</figcaption>\n</figure>\n\n<p>- ایس ایم ایم (SMM)</p>"
+      }
+    }
+  },
+  {
+    "id": "2026-12-09-7351-kazakhstan-seeks-uninterrupted-chrome-or",
+    "timestamp": "2026-12-09T13:33:25+00:00",
+    "author_name": "TMP Live Team",
+    "tags": [
+      "Breaking News"
+    ],
+    "likes": 1,
+    "views": 189,
+    "headline": "Kazakhstan Seeks Uninterrupted Chrome Ore Transit Through Russia",
+    "content": "<figure class=\"post-image\">\n<img src=\"https://tmpnewsmedia.786313.xyz/live/2026/12/09/kazakhstan-seeks-uninterrupted-chrome-ore-transit--5525.webp\" alt=\"Featured Image\">\n<figcaption>Featured Image</figcaption>\n</figure>\n\n<p>- SMM</p>",
+    "lang": "en",
+    "translations": {}
+  },
+  {
     "id": "7348",
     "timestamp": "2026-12-08T08:19:23+00:00",
     "author_name": "TMP Live Team",
